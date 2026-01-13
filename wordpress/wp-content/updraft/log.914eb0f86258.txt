@@ -1,0 +1,465 @@
+0000.000 (0) Opened log file at time: Sat, 10 Jan 2026 23:52:25 +0000 on http://localhost/prueba-tecnica/wordpress
+0000.005 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.9 WP: 6.9 PHP: 8.2.12 (apache2handler, Windows NT KEPAZAH 10.0 build 26100 (Windows 11) AMD64) MySQL: 12.1.2-MariaDB (max packet size=1048576) WPLANG: es_CL Server: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 safe_mode: 0 max_execution_time: 900 memory_limit: 512M (used: 93.8M | 100M) multisite: N openssl: OpenSSL 3.0.11 19 Sep 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.009 (0) Free space on disk containing Updraft's temporary directory: 193160.5 MB
+0000.030 (0) Tasks: Backup files: 1 (schedule: unset) Backup DB: 1 (schedule: unset)
+0000.035 (0) Semaphore (fd, wp_options) being initialised
+0000.051 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.063 (0) Set semaphore last lock (fd) time to 2026-01-10 23:52:25
+0000.066 (0) Semaphore lock (fd) complete
+0000.079 (0) Backup run: resumption=0, nonce=914eb0f86258, file_nonce=914eb0f86258 begun at=1768089145 (0s ago), job type=backup
+0000.087 (0) Scheduling a resumption (1) after 300 seconds (1768089445) in case this run gets aborted
+0000.103 (0) Checking if we have a zip executable available
+0000.111 (0) Creation of backups of directories: beginning
+0000.123 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0002.775 (0) Total entities for the zip file: 1624 directories, 7676 files (0 skipped as non-modified), 154 MB
+0002.840 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 100 files added (on-disk size: 0 KB)
+0002.895 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 200 files added (on-disk size: 0 KB)
+0002.899 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (2.7 MB, 201 (201) files added so far); re-opening (prior size: 0 KB)
+0004.511 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 300 files added (on-disk size: 1702.2 KB)
+0004.548 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 400 files added (on-disk size: 1702.2 KB)
+0004.592 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 500 files added (on-disk size: 1702.2 KB)
+0004.635 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 600 files added (on-disk size: 1702.2 KB)
+0004.683 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 700 files added (on-disk size: 1702.2 KB)
+0004.735 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 800 files added (on-disk size: 1702.2 KB)
+0004.782 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 900 files added (on-disk size: 1702.2 KB)
+0004.818 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25.1 MB, 7676 files batched, 779 (980) added so far); re-opening (prior size: 1702.2 KB)
+0013.949 (0) A useful amount of data was added after this amount of zip processing: 10.1 s (normalised: 10 s, rate: 2553.2 KB/s)
+0013.977 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 1000 files added (on-disk size: 8325.1 KB)
+0014.023 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 1100 files added (on-disk size: 8325.1 KB)
+0014.042 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25.9 MB, 7676 files batched, 147 (1127) added so far); re-opening (prior size: 8325.1 KB)
+0019.001 (0) A useful amount of data was added after this amount of zip processing: 5.1 s (normalised: 4.9 s, rate: 5196.4 KB/s)
+0019.009 (0) Performance is good - will increase the amount of data we attempt to batch (time=5.102746963501, normalised_time=4.926483624713, max_time=19.004417896271, data points known=1, old_max_bytes=26214400, new_max_bytes=60674848)
+0019.053 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 1200 files added (on-disk size: 13468 KB)
+0019.096 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 1300 files added (on-disk size: 13468 KB)
+0019.141 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 1400 files added (on-disk size: 13468 KB)
+0019.182 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 1500 files added (on-disk size: 13468 KB)
+0019.230 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 1600 files added (on-disk size: 13468 KB)
+0019.277 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 1700 files added (on-disk size: 13468 KB)
+0019.316 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 1800 files added (on-disk size: 13468 KB)
+0019.353 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 1900 files added (on-disk size: 13468 KB)
+0019.389 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 2000 files added (on-disk size: 13468 KB)
+0019.421 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 2100 files added (on-disk size: 13468 KB)
+0019.435 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (25.5 MB, 7676 files batched, 1001 (2128) added so far); re-opening (prior size: 13468 KB)
+0031.163 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 2200 files added (on-disk size: 21555.7 KB)
+0031.209 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 2300 files added (on-disk size: 21555.7 KB)
+0031.259 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 2400 files added (on-disk size: 21555.7 KB)
+0031.300 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 2500 files added (on-disk size: 21555.7 KB)
+0031.342 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 2600 files added (on-disk size: 21555.7 KB)
+0031.385 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 2700 files added (on-disk size: 21555.7 KB)
+0031.431 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 2800 files added (on-disk size: 21555.7 KB)
+0031.479 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 2900 files added (on-disk size: 21555.7 KB)
+0031.524 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 3000 files added (on-disk size: 21555.7 KB)
+0031.565 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 3100 files added (on-disk size: 21555.7 KB)
+0031.580 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (6.2 MB, 7676 files batched, 1001 (3129) added so far); re-opening (prior size: 21555.7 KB)
+0046.631 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 3200 files added (on-disk size: 23109.3 KB)
+0046.679 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 3300 files added (on-disk size: 23109.3 KB)
+0046.729 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 3400 files added (on-disk size: 23109.3 KB)
+0046.772 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 3500 files added (on-disk size: 23109.3 KB)
+0046.808 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 3600 files added (on-disk size: 23109.3 KB)
+0046.844 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 3700 files added (on-disk size: 23109.3 KB)
+0046.882 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 3800 files added (on-disk size: 23109.3 KB)
+0046.925 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 3900 files added (on-disk size: 23109.3 KB)
+0046.962 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 4000 files added (on-disk size: 23109.3 KB)
+0047.002 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 4100 files added (on-disk size: 23109.3 KB)
+0047.025 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (10.4 MB, 7676 files batched, 1001 (4130) added so far); re-opening (prior size: 23109.3 KB)
+0047.863 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 4200 files added (on-disk size: 25731.7 KB)
+0047.895 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 4300 files added (on-disk size: 25731.7 KB)
+0047.936 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 4400 files added (on-disk size: 25731.7 KB)
+0047.971 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 4500 files added (on-disk size: 25731.7 KB)
+0048.007 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 4600 files added (on-disk size: 25731.7 KB)
+0048.047 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 4700 files added (on-disk size: 25731.7 KB)
+0048.081 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 4800 files added (on-disk size: 25731.7 KB)
+0048.118 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 4900 files added (on-disk size: 25731.7 KB)
+0048.154 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 5000 files added (on-disk size: 25731.7 KB)
+0048.190 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 5100 files added (on-disk size: 25731.7 KB)
+0048.204 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (23.7 MB, 7676 files batched, 1001 (5131) added so far); re-opening (prior size: 25731.7 KB)
+0049.981 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 5200 files added (on-disk size: 32696.3 KB)
+0050.014 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 5300 files added (on-disk size: 32696.3 KB)
+0050.055 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 5400 files added (on-disk size: 32696.3 KB)
+0050.105 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 5500 files added (on-disk size: 32696.3 KB)
+0050.149 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 5600 files added (on-disk size: 32696.3 KB)
+0050.187 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 5700 files added (on-disk size: 32696.3 KB)
+0050.230 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 5800 files added (on-disk size: 32696.3 KB)
+0050.279 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 5900 files added (on-disk size: 32696.3 KB)
+0050.320 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 6000 files added (on-disk size: 32696.3 KB)
+0050.364 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 6100 files added (on-disk size: 32696.3 KB)
+0050.378 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (20.1 MB, 7676 files batched, 1001 (6132) added so far); re-opening (prior size: 32696.3 KB)
+0084.246 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 6200 files added (on-disk size: 40902.1 KB)
+0084.286 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 6300 files added (on-disk size: 40902.1 KB)
+0084.334 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 6400 files added (on-disk size: 40902.1 KB)
+0084.382 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 6500 files added (on-disk size: 40902.1 KB)
+0084.432 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 6600 files added (on-disk size: 40902.1 KB)
+0084.471 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 6700 files added (on-disk size: 40902.1 KB)
+0084.506 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 6800 files added (on-disk size: 40902.1 KB)
+0084.550 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 6900 files added (on-disk size: 40902.1 KB)
+0084.589 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 7000 files added (on-disk size: 40902.1 KB)
+0084.623 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 7100 files added (on-disk size: 40902.1 KB)
+0084.637 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (12.2 MB, 7676 files batched, 1001 (7133) added so far); re-opening (prior size: 40902.1 KB)
+0094.999 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 7200 files added (on-disk size: 44942 KB)
+0095.035 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 7300 files added (on-disk size: 44942 KB)
+0095.069 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 7400 files added (on-disk size: 44942 KB)
+0095.106 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 7500 files added (on-disk size: 44942 KB)
+0095.151 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.tmp: 7600 files added (on-disk size: 44942 KB)
+0100.391 (0) Creating zip file manifest (backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.list-temp.tmp)
+0100.420 (0) Successfully created zip file manifest (size: 630276)
+0100.789 (0) Created plugins zip (0) - 45610.1 KB in 100.7 s (453.1 KB/s) (sha1: ff909d5414761784771742f4b9211bba93110097, sha256: 57c670dfc98e44ef8c8823422649384ea775185bc3f694b15cc6b7bc8bf8b801)
+0100.806 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0100.810 (0) No remote despatch: user chose no remote backup service
+0100.814 (0) Recording as successfully uploaded: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip
+0100.822 (0) Deleting zip manifest (backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip.list.tmp)
+0100.831 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0100.836 (0) Number of backup sets in history: 0; groups (db): 1
+0100.839 (0) Number of backup sets in history: 0; groups (files): 1
+0100.843 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0100.875 (0) Beginning creation of dump of themes (split every: 400 MB)
+0101.056 (0) Total entities for the zip file: 67 directories, 514 files (0 skipped as non-modified), 15.4 MB
+0101.100 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0101.156 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0101.210 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0101.262 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0101.318 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0106.280 (0) Creating zip file manifest (backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-themes.zip.list-temp.tmp)
+0106.287 (0) Successfully created zip file manifest (size: 35828)
+0106.415 (0) Created themes zip (0) - 14129.4 KB in 5.5 s (2554.5 KB/s) (sha1: 562ea8bf28df309fa0244cc08a1c4418dde858ff, sha256: 298fd1cc1e6f58d5373150626d68dffde334e004f59847198be9406e562529ae)
+0106.428 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0106.432 (0) No remote despatch: user chose no remote backup service
+0106.436 (0) Recording as successfully uploaded: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-themes.zip
+0106.443 (0) Deleting zip manifest (backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-themes.zip.list.tmp)
+0106.450 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0106.456 (0) Number of backup sets in history: 0; groups (db): 1
+0106.459 (0) Number of backup sets in history: 0; groups (files): 1
+0106.463 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0106.479 (0) Exclusion option setting (uploads): backup*,*backups,backwpup*,wp-clone,snapshots,wp-staging
+0106.482 (0) Looking for candidates to backup in: C:\xampp\htdocs\prueba-tecnica\wordpress/wp-content/uploads
+0106.486 (0) finding files: 2026: adding to list (1)
+0106.490 (0) finding files: elementor: adding to list (2)
+0106.493 (0) Beginning creation of dump of uploads (split every: 400 MB)
+0106.563 (0) Total entities for the zip file: 6 directories, 208 files (0 skipped as non-modified), 39 MB
+0106.607 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-uploads.zip.tmp: 100 files added (on-disk size: 0 KB)
+0106.651 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-uploads.zip.tmp: 200 files added (on-disk size: 0 KB)
+0106.816 (0) Creating zip file manifest (backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-uploads.zip.list-temp.tmp)
+0106.821 (0) Successfully created zip file manifest (size: 15641)
+0107.142 (0) Created uploads zip (0) - 39959.8 KB in 0.6 s (62418.7 KB/s) (sha1: 30f6437c9927ec05267cec4df5feb61038d58c91, sha256: 3ec9f00c1b29457e91bb7e8310e4088bf14886196906bd73680b2a79f0763832)
+0107.154 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0107.158 (0) No remote despatch: user chose no remote backup service
+0107.161 (0) Recording as successfully uploaded: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-uploads.zip
+0107.168 (0) Deleting zip manifest (backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-uploads.zip.list.tmp)
+0107.175 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0107.179 (0) Number of backup sets in history: 0; groups (db): 1
+0107.182 (0) Number of backup sets in history: 0; groups (files): 1
+0107.186 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0107.198 (0) No backup of mu-plugins: excluded by user's options
+0107.205 (0) Beginning backup of other directories found in the content directory (index: 0)
+0107.209 (0) Exclusion option setting (others): upgrade,cache,updraft,backup*,*backups,mysql.sql,debug.log
+0107.212 (0) Looking for candidates to backup in: C:\xampp\htdocs\prueba-tecnica\wordpress/wp-content
+0107.216 (0) finding files: index.php: adding to list (1)
+0107.219 (0) finding files: languages: adding to list (2)
+0107.222 (0) finding files: plugins: skipping: this is the plugins directory
+0107.225 (0) finding files: themes: skipping: this is the themes directory
+0107.228 (0) finding files: updraft: skipping: this is the updraft directory
+0107.231 (0) finding files: upgrade: skipping: excluded by options
+0107.235 (0) finding files: uploads: skipping: this is the uploads directory
+0107.238 (0) finding files: wflogs: adding to list (3)
+0107.308 (0) Total entities for the zip file: 4 directories, 262 files (0 skipped as non-modified), 20.7 MB
+0107.351 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-others.zip.tmp: 100 files added (on-disk size: 0 KB)
+0107.403 (0) Zip: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-others.zip.tmp: 200 files added (on-disk size: 0 KB)
+0115.273 (0) Creating zip file manifest (backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-others.zip.list-temp.tmp)
+0115.279 (0) Successfully created zip file manifest (size: 18715)
+0115.363 (0) Created others zip (0) - 8365.7 KB in 8.1 s (1030.8 KB/s) (sha1: fc5a56a0785d50e9f4ff9a4032d80adb5ebd79a1, sha256: 2629afb4c89bb458943d5f442144e419cb45fe23787df04cc723bce3dd2ece16)
+0115.374 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0115.378 (0) No remote despatch: user chose no remote backup service
+0115.381 (0) Recording as successfully uploaded: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-others.zip
+0115.389 (0) Deleting zip manifest (backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-others.zip.list.tmp)
+0115.397 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0115.401 (0) Number of backup sets in history: 0; groups (db): 1
+0115.404 (0) Number of backup sets in history: 0; groups (files): 1
+0115.408 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0115.431 (0) Saving backup status to database (elements: 8)
+0115.439 (0) Beginning creation of database dump (WordPress DB)
+0115.442 (0) SQL compatibility mode is: NO_ZERO_IN_DATE,NO_ENGINE_SUBSTITUTION
+0115.503 (0) Table wp_options: Total expected rows (via COUNT): 283
+0115.509 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0115.594 (0) Table wp_options: Rows added in this batch (next record: 535): 279 (uncompressed bytes in this segment=2288185) in 0.13 seconds
+0115.613 (0) Table wp_options: finishing file(s) (2, 357.4 KB)
+0115.629 (0) Table wp_users: Total expected rows (via COUNT): 1
+0115.633 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0115.642 (0) Table wp_users: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1211) in 0.02 seconds
+0115.657 (0) Table wp_users: finishing file(s) (2, 0.6 KB)
+0115.675 (0) Table wp_usermeta: Total expected rows (via COUNT): 31
+0115.679 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0115.687 (0) Table wp_usermeta: Rows added in this batch (next record: 33): 31 (uncompressed bytes in this segment=3296) in 0.02 seconds
+0115.705 (0) Table wp_usermeta: finishing file(s) (2, 1.6 KB)
+0115.724 (0) Table wp_commentmeta: Total expected rows (via COUNT): 0
+0115.735 (0) Table wp_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=634) in 0.02 seconds
+0115.771 (0) Table wp_commentmeta: finishing file(s) (2, 0.4 KB)
+0115.784 (0) Table wp_comments: Total expected rows (via COUNT): 1
+0115.788 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0115.795 (0) Table wp_comments: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1926) in 0.02 seconds
+0115.810 (0) Table wp_comments: finishing file(s) (2, 0.8 KB)
+0115.829 (0) Table wp_e_notes: Total expected rows (via COUNT): 0
+0115.837 (0) Table wp_e_notes: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1885) in 0.02 seconds
+0115.855 (0) Table wp_e_notes: finishing file(s) (2, 0.7 KB)
+0115.869 (0) Table wp_e_notes_users_relations: Total expected rows (via COUNT): 0
+0115.873 (0) Table wp_e_notes_users_relations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=852) in 0.01 seconds
+0115.888 (0) Table wp_e_notes_users_relations: finishing file(s) (2, 0.4 KB)
+0115.922 (0) Table wp_links: Total expected rows (via COUNT): 0
+0115.926 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1027) in 0.02 seconds
+0115.941 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+0115.984 (0) Table wp_postmeta: Total expected rows (via COUNT): 628
+0115.988 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0116.047 (0) Table wp_postmeta: Rows added in this batch (next record: 936): 628 (uncompressed bytes in this segment=1759502) in 0.10 seconds
+0116.066 (0) Table wp_postmeta: finishing file(s) (2, 175 KB)
+0116.088 (0) Table wp_posts: Total expected rows (via COUNT): 122
+0116.091 (0) Table is relatively small; fetch_rows will thus be: 200 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0116.105 (0) Table wp_posts: Rows added in this batch (next record: 133): 122 (uncompressed bytes in this segment=370028) in 0.03 seconds
+0116.124 (0) Table wp_posts: finishing file(s) (2, 14.6 KB)
+0116.136 (0) Table wp_term_relationships: Total expected rows (approximate): 17
+0116.146 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 17 (uncompressed bytes in this segment=910) in 0.01 seconds
+0116.161 (0) Table wp_term_relationships: finishing file(s) (2, 0.4 KB)
+0116.179 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 9
+0116.183 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0116.191 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 9): 9 (uncompressed bytes in this segment=1191) in 0.02 seconds
+0116.210 (0) Table wp_term_taxonomy: finishing file(s) (2, 0.5 KB)
+0116.240 (0) Table wp_termmeta: Total expected rows (via COUNT): 0
+0116.247 (0) Table wp_termmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=607) in 0.02 seconds
+0116.279 (0) Table wp_termmeta: finishing file(s) (2, 0.4 KB)
+0116.294 (0) Table wp_terms: Total expected rows (via COUNT): 9
+0116.298 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0116.306 (0) Table wp_terms: Rows added in this batch (next record: 9): 9 (uncompressed bytes in this segment=966) in 0.02 seconds
+0116.321 (0) Table wp_terms: finishing file(s) (2, 0.5 KB)
+0116.334 (0) Table wp_e_events: Total expected rows (via COUNT): 3
+0116.338 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0116.343 (0) Table wp_e_events: Rows added in this batch (next record: 3): 3 (uncompressed bytes in this segment=1170) in 0.01 seconds
+0116.358 (0) Table wp_e_events: finishing file(s) (2, 0.5 KB)
+0116.372 (0) Table wp_e_submissions: Total expected rows (via COUNT): 0
+0116.379 (0) Table wp_e_submissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1979) in 0.01 seconds
+0116.394 (0) Table wp_e_submissions: finishing file(s) (2, 0.7 KB)
+0116.409 (0) Table wp_e_submissions_actions_log: Total expected rows (via COUNT): 0
+0116.413 (0) Table wp_e_submissions_actions_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1140) in 0.01 seconds
+0116.428 (0) Table wp_e_submissions_actions_log: finishing file(s) (2, 0.5 KB)
+0116.445 (0) Table wp_e_submissions_values: Total expected rows (via COUNT): 0
+0116.450 (0) Table wp_e_submissions_values: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=673) in 0.01 seconds
+0116.467 (0) Table wp_e_submissions_values: finishing file(s) (2, 0.4 KB)
+0116.482 (0) Table wp_wfauditevents: Total expected rows (via COUNT): 0
+0116.486 (0) Table wp_wfauditevents: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=742) in 0.01 seconds
+0116.501 (0) Table wp_wfauditevents: finishing file(s) (2, 0.4 KB)
+0116.515 (0) Table wp_wfblockediplog: Total expected rows (approximate): 0
+0116.520 (0) Table wp_wfblockediplog: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=661) in 0.01 seconds
+0116.534 (0) Table wp_wfblockediplog: finishing file(s) (2, 0.4 KB)
+0116.548 (0) Table wp_wfblocks7: Total expected rows (via COUNT): 0
+0116.552 (0) Table wp_wfblocks7: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=850) in 0.01 seconds
+0116.568 (0) Table wp_wfblocks7: finishing file(s) (2, 0.4 KB)
+0116.580 (0) Table wp_wfconfig: Total expected rows (approximate): 261
+0116.593 (0) Table wp_wfconfig: Rows added in this batch (next record: 1000): 261 (uncompressed bytes in this segment=129886) in 0.02 seconds
+0116.609 (0) Table wp_wfconfig: finishing file(s) (2, 26.1 KB)
+0116.623 (0) Table wp_wfcrawlers: Total expected rows (approximate): 0
+0116.628 (0) Table wp_wfcrawlers: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=586) in 0.01 seconds
+0116.643 (0) Table wp_wfcrawlers: finishing file(s) (2, 0.4 KB)
+0116.658 (0) Table wp_wffilechanges: Total expected rows (approximate): 0
+0116.662 (0) Table wp_wffilechanges: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=485) in 0.01 seconds
+0116.678 (0) Table wp_wffilechanges: finishing file(s) (2, 0.3 KB)
+0116.699 (0) Table wp_wffilemods: Total expected rows (approximate): 1
+0116.704 (0) Table wp_wffilemods: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=895) in 0.01 seconds
+0116.723 (0) Table wp_wffilemods: finishing file(s) (2, 0.4 KB)
+0116.737 (0) Table wp_wfhits: Total expected rows (via COUNT): 0
+0116.742 (0) Table wp_wfhits: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=995) in 0.01 seconds
+0116.784 (0) Table wp_wfhits: finishing file(s) (2, 0.5 KB)
+0116.797 (0) Table wp_wfhoover: Total expected rows (via COUNT): 0
+0116.801 (0) Table wp_wfhoover: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=548) in 0.01 seconds
+0116.815 (0) Table wp_wfhoover: finishing file(s) (2, 0.4 KB)
+0116.828 (0) Table wp_wfissues: Total expected rows (via COUNT): 0
+0116.832 (0) Table wp_wfissues: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=863) in 0.01 seconds
+0116.847 (0) Table wp_wfissues: finishing file(s) (2, 0.4 KB)
+0116.860 (0) Table wp_wfknownfilelist: Total expected rows (via COUNT): 0
+0116.865 (0) Table wp_wfknownfilelist: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=498) in 0.01 seconds
+0116.879 (0) Table wp_wfknownfilelist: finishing file(s) (2, 0.3 KB)
+0116.891 (0) Table wp_wflivetraffichuman: Total expected rows (approximate): 0
+0116.896 (0) Table wp_wflivetraffichuman: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=683) in 0.01 seconds
+0116.910 (0) Table wp_wflivetraffichuman: finishing file(s) (2, 0.4 KB)
+0116.931 (0) Table wp_wflocs: Total expected rows (approximate): 0
+0116.936 (0) Table wp_wflocs: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=712) in 0.02 seconds
+0116.950 (0) Table wp_wflocs: finishing file(s) (2, 0.4 KB)
+0116.962 (0) Table wp_wflogins: Total expected rows (via COUNT): 0
+0116.967 (0) Table wp_wflogins: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=727) in 0.01 seconds
+0116.981 (0) Table wp_wflogins: finishing file(s) (2, 0.4 KB)
+0116.994 (0) Table wp_wfls_2fa_secrets: Total expected rows (via COUNT): 0
+0116.998 (0) Table wp_wfls_2fa_secrets: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=714) in 0.01 seconds
+0117.013 (0) Table wp_wfls_2fa_secrets: finishing file(s) (2, 0.4 KB)
+0117.026 (0) Table wp_wfls_role_counts: Total expected rows (approximate): 0
+0117.031 (0) Table wp_wfls_role_counts: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=576) in 0.01 seconds
+0117.046 (0) Table wp_wfls_role_counts: finishing file(s) (2, 0.4 KB)
+0117.059 (0) Table wp_wfls_settings: Total expected rows (approximate): 30
+0117.064 (0) Table wp_wfls_settings: Rows added in this batch (next record: 1000): 30 (uncompressed bytes in this segment=2097) in 0.01 seconds
+0117.078 (0) Table wp_wfls_settings: finishing file(s) (2, 0.9 KB)
+0117.090 (0) Table wp_wfnotifications: Total expected rows (approximate): 0
+0117.095 (0) Table wp_wfnotifications: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=645) in 0.01 seconds
+0117.109 (0) Table wp_wfnotifications: finishing file(s) (2, 0.4 KB)
+0117.124 (0) Table wp_wfpendingissues: Total expected rows (via COUNT): 0
+0117.128 (0) Table wp_wfpendingissues: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=905) in 0.01 seconds
+0117.142 (0) Table wp_wfpendingissues: finishing file(s) (2, 0.4 KB)
+0117.155 (0) Table wp_wfreversecache: Total expected rows (approximate): 0
+0117.159 (0) Table wp_wfreversecache: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=531) in 0.01 seconds
+0117.174 (0) Table wp_wfreversecache: finishing file(s) (2, 0.3 KB)
+0117.188 (0) Table wp_wfsecurityevents: Total expected rows (via COUNT): 0
+0117.192 (0) Table wp_wfsecurityevents: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=715) in 0.01 seconds
+0117.206 (0) Table wp_wfsecurityevents: finishing file(s) (2, 0.4 KB)
+0117.220 (0) Table wp_wfsnipcache: Total expected rows (via COUNT): 0
+0117.225 (0) Table wp_wfsnipcache: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=732) in 0.01 seconds
+0117.253 (0) Table wp_wfsnipcache: finishing file(s) (2, 0.4 KB)
+0117.267 (0) Table wp_wfstatus: Total expected rows (via COUNT): 10
+0117.270 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0117.279 (0) Table wp_wfstatus: Rows added in this batch (next record: 10): 10 (uncompressed bytes in this segment=1673) in 0.02 seconds
+0117.294 (0) Table wp_wfstatus: finishing file(s) (2, 0.8 KB)
+0117.307 (0) Table wp_wftrafficrates: Total expected rows (approximate): 0
+0117.316 (0) Table wp_wftrafficrates: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=600) in 0.01 seconds
+0117.330 (0) Table wp_wftrafficrates: finishing file(s) (2, 0.4 KB)
+0117.342 (0) Table wp_wfwaffailures: Total expected rows (via COUNT): 0
+0117.347 (0) Table wp_wfwaffailures: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=562) in 0.01 seconds
+0117.363 (0) Table wp_wfwaffailures: finishing file(s) (2, 0.4 KB)
+0117.380 (0) Table wp_yoast_indexable: Total expected rows (via COUNT): 12
+0117.384 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0117.392 (0) Table wp_yoast_indexable: Rows added in this batch (next record: 12): 12 (uncompressed bytes in this segment=10454) in 0.02 seconds
+0117.418 (0) Table wp_yoast_indexable: finishing file(s) (2, 2.3 KB)
+0117.436 (0) Table wp_yoast_indexable_hierarchy: Total expected rows (approximate): 11
+0117.445 (0) Table wp_yoast_indexable_hierarchy: Rows added in this batch (next record: 1000): 11 (uncompressed bytes in this segment=967) in 0.01 seconds
+0117.460 (0) Table wp_yoast_indexable_hierarchy: finishing file(s) (2, 0.4 KB)
+0117.474 (0) Table wp_yoast_migrations: Total expected rows (via COUNT): 24
+0117.478 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0117.487 (0) Table wp_yoast_migrations: Rows added in this batch (next record: 24): 24 (uncompressed bytes in this segment=1234) in 0.02 seconds
+0117.501 (0) Table wp_yoast_migrations: finishing file(s) (2, 0.6 KB)
+0117.517 (0) Table wp_yoast_primary_term: Total expected rows (via COUNT): 0
+0117.525 (0) Table wp_yoast_primary_term: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=829) in 0.01 seconds
+0117.541 (0) Table wp_yoast_primary_term: finishing file(s) (2, 0.4 KB)
+0117.554 (0) Table wp_yoast_seo_links: Total expected rows (via COUNT): 15
+0117.558 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0117.568 (0) Table wp_yoast_seo_links: Rows added in this batch (next record: 18): 15 (uncompressed bytes in this segment=3659) in 0.02 seconds
+0117.583 (0) Table wp_yoast_seo_links: finishing file(s) (2, 1 KB)
+0117.587 (0) PHP event: code E_WARNING: filemtime(): stat failed for C:\xampp\htdocs\prueba-tecnica\wordpress/wp-content/updraft/backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db.gz (line 1923, C:\xampp\htdocs\prueba-tecnica\wordpress\wp-content\plugins\updraftplus\backup.php)
+0117.593 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_options.table.tmpr536.gz (1/48/fopen): adding to final database dump
+0117.603 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_options.table.gz (2/48/fopen): adding to final database dump
+0117.608 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_users.table.tmpr2.gz (3/48/fopen): adding to final database dump
+0117.612 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_users.table.gz (4/48/fopen): adding to final database dump
+0117.616 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_usermeta.table.tmpr34.gz (5/48/fopen): adding to final database dump
+0117.620 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_usermeta.table.gz (6/48/fopen): adding to final database dump
+0117.623 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_commentmeta.table.tmpr0.gz (7/48/fopen): adding to final database dump
+0117.627 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_commentmeta.table.gz (8/48/fopen): adding to final database dump
+0117.630 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_comments.table.tmpr2.gz (9/48/fopen): adding to final database dump
+0117.634 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_comments.table.gz (10/48/fopen): adding to final database dump
+0117.638 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_e_notes.table.tmpr0.gz (11/48/fopen): adding to final database dump
+0117.643 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_e_notes.table.gz (12/48/fopen): adding to final database dump
+0117.647 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_e_notes_users_relations.table.tmpr0.gz (13/48/fopen): adding to final database dump
+0117.650 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_e_notes_users_relations.table.gz (14/48/fopen): adding to final database dump
+0117.654 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_links.table.tmpr0.gz (15/48/fopen): adding to final database dump
+0117.658 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_links.table.gz (16/48/fopen): adding to final database dump
+0117.662 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_postmeta.table.tmpr937.gz (17/48/fopen): adding to final database dump
+0117.670 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_postmeta.table.gz (18/48/fopen): adding to final database dump
+0117.674 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_posts.table.tmpr134.gz (19/48/fopen): adding to final database dump
+0117.678 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_posts.table.gz (20/48/fopen): adding to final database dump
+0117.681 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_term_relationships.table.tmpr100001.gz (21/48/fopen): adding to final database dump
+0117.685 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_term_relationships.table.gz (22/48/fopen): adding to final database dump
+0117.689 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_term_taxonomy.table.tmpr10.gz (23/48/fopen): adding to final database dump
+0117.693 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_term_taxonomy.table.gz (24/48/fopen): adding to final database dump
+0117.697 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_termmeta.table.tmpr0.gz (25/48/fopen): adding to final database dump
+0117.701 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_termmeta.table.gz (26/48/fopen): adding to final database dump
+0117.704 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_terms.table.tmpr10.gz (27/48/fopen): adding to final database dump
+0117.708 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_terms.table.gz (28/48/fopen): adding to final database dump
+0117.711 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_e_events.table.tmpr4.gz (29/48/fopen): adding to final database dump
+0117.715 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_e_events.table.gz (30/48/fopen): adding to final database dump
+0117.719 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_e_submissions.table.tmpr0.gz (31/48/fopen): adding to final database dump
+0117.723 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_e_submissions.table.gz (32/48/fopen): adding to final database dump
+0117.726 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_e_submissions_actions_log.table.tmpr0.gz (33/48/fopen): adding to final database dump
+0117.730 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_e_submissions_actions_log.table.gz (34/48/fopen): adding to final database dump
+0117.734 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_e_submissions_values.table.tmpr0.gz (35/48/fopen): adding to final database dump
+0117.738 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_e_submissions_values.table.gz (36/48/fopen): adding to final database dump
+0117.741 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfauditevents.table.tmpr0.gz (37/48/fopen): adding to final database dump
+0117.746 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfauditevents.table.gz (38/48/fopen): adding to final database dump
+0117.749 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfblockediplog.table.tmpr1.gz (39/48/fopen): adding to final database dump
+0117.784 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfblockediplog.table.gz (40/48/fopen): adding to final database dump
+0117.792 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfblocks7.table.tmpr0.gz (41/48/fopen): adding to final database dump
+0117.797 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfblocks7.table.gz (42/48/fopen): adding to final database dump
+0117.810 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfconfig.table.tmpr1001.gz (43/48/fopen): adding to final database dump
+0117.814 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfconfig.table.gz (44/48/fopen): adding to final database dump
+0117.818 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfcrawlers.table.tmpr1.gz (45/48/fopen): adding to final database dump
+0117.822 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfcrawlers.table.gz (46/48/fopen): adding to final database dump
+0117.825 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wffilechanges.table.tmpr1.gz (47/48/fopen): adding to final database dump
+0117.829 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wffilechanges.table.gz (48/48/fopen): adding to final database dump
+0117.832 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wffilemods.table.tmpr1.gz (49/48/fopen): adding to final database dump
+0117.837 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wffilemods.table.gz (50/48/fopen): adding to final database dump
+0117.841 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfhits.table.tmpr0.gz (51/48/fopen): adding to final database dump
+0117.845 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfhits.table.gz (52/48/fopen): adding to final database dump
+0117.849 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfhoover.table.tmpr0.gz (53/48/fopen): adding to final database dump
+0117.852 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfhoover.table.gz (54/48/fopen): adding to final database dump
+0117.856 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfissues.table.tmpr0.gz (55/48/fopen): adding to final database dump
+0117.860 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfissues.table.gz (56/48/fopen): adding to final database dump
+0117.864 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfknownfilelist.table.tmpr0.gz (57/48/fopen): adding to final database dump
+0117.867 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfknownfilelist.table.gz (58/48/fopen): adding to final database dump
+0117.871 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wflivetraffichuman.table.tmpr1.gz (59/48/fopen): adding to final database dump
+0117.875 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wflivetraffichuman.table.gz (60/48/fopen): adding to final database dump
+0117.878 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wflocs.table.tmpr1.gz (61/48/fopen): adding to final database dump
+0117.882 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wflocs.table.gz (62/48/fopen): adding to final database dump
+0117.885 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wflogins.table.tmpr0.gz (63/48/fopen): adding to final database dump
+0117.889 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wflogins.table.gz (64/48/fopen): adding to final database dump
+0117.892 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfls_2fa_secrets.table.tmpr0.gz (65/48/fopen): adding to final database dump
+0117.896 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfls_2fa_secrets.table.gz (66/48/fopen): adding to final database dump
+0117.899 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfls_role_counts.table.tmpr1.gz (67/48/fopen): adding to final database dump
+0117.903 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfls_role_counts.table.gz (68/48/fopen): adding to final database dump
+0117.906 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfls_settings.table.tmpr1001.gz (69/48/fopen): adding to final database dump
+0117.910 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfls_settings.table.gz (70/48/fopen): adding to final database dump
+0117.913 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfnotifications.table.tmpr1.gz (71/48/fopen): adding to final database dump
+0117.916 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfnotifications.table.gz (72/48/fopen): adding to final database dump
+0117.920 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfpendingissues.table.tmpr0.gz (73/48/fopen): adding to final database dump
+0117.923 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfpendingissues.table.gz (74/48/fopen): adding to final database dump
+0117.927 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfreversecache.table.tmpr1.gz (75/48/fopen): adding to final database dump
+0117.930 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfreversecache.table.gz (76/48/fopen): adding to final database dump
+0117.934 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfsecurityevents.table.tmpr0.gz (77/48/fopen): adding to final database dump
+0117.937 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfsecurityevents.table.gz (78/48/fopen): adding to final database dump
+0117.941 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfsnipcache.table.tmpr0.gz (79/48/fopen): adding to final database dump
+0117.945 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfsnipcache.table.gz (80/48/fopen): adding to final database dump
+0117.948 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfstatus.table.tmpr11.gz (81/48/fopen): adding to final database dump
+0117.951 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfstatus.table.gz (82/48/fopen): adding to final database dump
+0117.955 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wftrafficrates.table.tmpr1.gz (83/48/fopen): adding to final database dump
+0117.959 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wftrafficrates.table.gz (84/48/fopen): adding to final database dump
+0117.963 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfwaffailures.table.tmpr0.gz (85/48/fopen): adding to final database dump
+0117.966 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_wfwaffailures.table.gz (86/48/fopen): adding to final database dump
+0117.970 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_yoast_indexable.table.tmpr13.gz (87/48/fopen): adding to final database dump
+0117.973 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_yoast_indexable.table.gz (88/48/fopen): adding to final database dump
+0117.977 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_yoast_indexable_hierarchy.table.tmpr1001.gz (89/48/fopen): adding to final database dump
+0117.980 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_yoast_indexable_hierarchy.table.gz (90/48/fopen): adding to final database dump
+0117.983 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_yoast_migrations.table.tmpr25.gz (91/48/fopen): adding to final database dump
+0117.987 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_yoast_migrations.table.gz (92/48/fopen): adding to final database dump
+0117.990 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_yoast_primary_term.table.tmpr0.gz (93/48/fopen): adding to final database dump
+0117.994 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_yoast_primary_term.table.gz (94/48/fopen): adding to final database dump
+0117.997 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_yoast_seo_links.table.tmpr19.gz (95/48/fopen): adding to final database dump
+0118.000 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db-table-wp_yoast_seo_links.table.gz (96/48/fopen): adding to final database dump
+0118.057 (0) Ocurrió un error al tratar de recuperar el estado de la rutina (Cannot load from mysql.proc. The table is probably corrupted - SHOW FUNCTION STATUS WHERE DB = 'wordpress_prueba')
+0118.065 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db.gz: finished writing out complete database file (596.9 KB)
+0118.098 (0) Total database tables backed up: 48 (backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db.gz, size: 611362, sha1: c6171d34f609b920d97669a006dc9154a9eef123, sha256: 3545907be208e789b7eedae1e3915793d3ac880b646d63b47f8f898866bb31cf)
+0118.114 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-plugins.zip: plugins: This file has already been successfully processed
+0118.118 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-themes.zip: themes: This file has already been successfully processed
+0118.121 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-uploads.zip: uploads: This file has already been successfully processed
+0118.125 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-others.zip: others: This file has already been successfully processed
+0118.128 (0) backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db.gz: db: This file has not yet been successfully uploaded: will queue
+0118.132 (0) Saving backup history. Total backup size: 106.1 MB
+0118.141 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0118.151 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0118.155 (0) No remote despatch: user chose no remote backup service
+0118.159 (0) Recording as successfully uploaded: backup_2026-01-10-2052_Prueba_Tcnica_Webmaster_914eb0f86258-db.gz
+0118.170 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0118.175 (0) Number of backup sets in history: 1; groups (db): 1
+0118.178 (0) Examining (for databases) backup set with group_id=0, nonce=914eb0f86258, datestamp=1768089145 (Jan 10 2026 23:52:25)
+0118.181 (0) This backup set is the backup set just made, so will not be deleted.
+0118.181 (0) Number of backup sets in history: 1; groups (files): 1
+0118.185 (0) Examining (for files) backup set with nonce=914eb0f86258, datestamp=1768089145 (Jan 10 2026 23:52:25)
+0118.185 (0) This backup set is the backup set just made, so will not be deleted.
+0118.188 (0) This backup set is the backup set just made, so will not be deleted.
+0118.188 (0) This backup set is the backup set just made, so will not be deleted.
+0118.189 (0) This backup set is the backup set just made, so will not be deleted.
+0118.189 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0118.192 (0) Retain: saving new backup history (sets now: 1) and finishing retain operation
+0118.200 (0) Resume backup (914eb0f86258, 0): finish run
+0118.210 (0) Decremented the semaphore (fd) by 1
+0118.217 (0) Semaphore (fd) unlocked
+0118.221 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0118.232 (0) The backup succeeded and is now complete
+0118.236 (0) No email will/can be sent - the user has not configured an email address.
+0118.240 (0) La copia de seguridad se ha realizado correctamente y se ha completado
