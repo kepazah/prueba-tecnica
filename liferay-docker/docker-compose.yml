@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+  liferay:
+    image: liferay/portal:7.4.3.112-ga112
+    ports:
+      - "8080:8080"
+    volumes:
+      - liferay_data:/opt/liferay/data
+      - liferay_deploy:/opt/liferay/deploy
+
+volumes:
+  liferay_data:
+  liferay_deploy:
