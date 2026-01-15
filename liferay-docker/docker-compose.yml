@@ -5,9 +5,7 @@ services:
     ports:
       - "8080:8080"
     volumes:
-      - liferay_data:/opt/liferay/data
-      - liferay_deploy:/opt/liferay/deploy
-
-volumes:
-  liferay_data:
-  liferay_deploy:
+      - ./data:/opt/liferay/data          # Cambiado a carpeta local
+      - ./deploy:/opt/liferay/deploy      # Cambiado a carpeta local
+    environment:
+      - LIFERAY_JVM_OPTS=-Xmx2048m -Xms1024m
